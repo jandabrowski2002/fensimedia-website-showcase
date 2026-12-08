@@ -1,0 +1,146 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "760px",
+      "wideSize": "1320px"
+    },
+    "color": {
+      "defaultPalette": false,
+      "defaultGradients": false,
+      "palette": [
+        {
+          "slug": "base",
+          "name": "Light grey (background)",
+          "color": "#EBE9E6"
+        },
+        {
+          "slug": "surface",
+          "name": "White",
+          "color": "#FFFFFF"
+        },
+        {
+          "slug": "contrast",
+          "name": "Brown (text, dark backgrounds)",
+          "color": "#3E2723"
+        },
+        {
+          "slug": "muted",
+          "name": "Light brown (secondary text)",
+          "color": "#6B5753"
+        },
+        {
+          "slug": "accent",
+          "name": "Pink (accent, tile backgrounds – not for text)",
+          "color": "#F4C9D6"
+        }
+      ]
+    },
+    "typography": {
+      "defaultFontSizes": false,
+      "fluid": true,
+      "fontFamilies": [
+        {
+          "slug": "body",
+          "name": "Poppins",
+          "fontFamily": "Poppins, system-ui, sans-serif",
+          "fontFace": "… self-hosted WOFF2, latin + latin-ext subsets, font-display: swap"
+        },
+        {
+          "slug": "heading",
+          "name": "Playfair Display",
+          "fontFamily": "\"Playfair Display\", Georgia, serif",
+          "fontFace": "… self-hosted WOFF2, latin + latin-ext subsets, font-display: swap"
+        },
+        {
+          "slug": "script",
+          "name": "New Icon Script",
+          "fontFamily": "\"New Icon Script\", \"Playfair Display\", Georgia, serif",
+          "fontFace": "… self-hosted WOFF2, latin + latin-ext subsets, font-display: swap"
+        }
+      ],
+      "fontSizes": [
+        {
+          "slug": "small",
+          "name": "Small",
+          "size": "0.875rem",
+          "fluid": false
+        },
+        {
+          "slug": "medium",
+          "name": "Medium",
+          "size": "1.125rem",
+          "fluid": {
+            "min": "1rem",
+            "max": "1.125rem"
+          }
+        },
+        {
+          "slug": "large",
+          "name": "Large",
+          "size": "1.75rem",
+          "fluid": {
+            "min": "1.375rem",
+            "max": "1.75rem"
+          }
+        },
+        {
+          "slug": "x-large",
+          "name": "Extra large",
+          "size": "4.5rem",
+          "fluid": {
+            "min": "2.4rem",
+            "max": "4.5rem"
+          }
+        },
+        {
+          "slug": "xx-large",
+          "name": "Hero",
+          "size": "5.4rem",
+          "fluid": {
+            "min": "2.9rem",
+            "max": "5.4rem"
+          }
+        }
+      ]
+    },
+    "spacing": {
+      "defaultSpacingSizes": false,
+      "spacingSizes": [
+        {
+          "slug": "20",
+          "name": "XS",
+          "size": "0.5rem"
+        },
+        {
+          "slug": "30",
+          "name": "S",
+          "size": "1rem"
+        },
+        {
+          "slug": "40",
+          "name": "M",
+          "size": "1.5rem"
+        },
+        {
+          "slug": "50",
+          "name": "L",
+          "size": "clamp(2rem, 4vw, 3rem)"
+        },
+        {
+          "slug": "60",
+          "name": "XL",
+          "size": "clamp(3rem, 6vw, 5rem)"
+        },
+        {
+          "slug": "70",
+          "name": "XXL",
+          "size": "clamp(4rem, 9vw, 8rem)"
+        }
+      ]
+    }
+  },
+  "styles": "… global element and block styles (buttons, headings, links) use only the tokens above"
+}
