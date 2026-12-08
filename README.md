@@ -66,4 +66,4 @@ Client project, 2026: design implementation, development, migration and launch. 
 ## About me
 
 Jan Dąbrowski – .NET, web and Flutter developer.
-[jandabrowski77@gmail.com](mailto:jandabrowski77@gmail.com) · [GitHub](https://github.com/jandabrowski2002)
+[jandabrowski.dev](https://jandabrowski.dev) · [jandabrowski77@gmail.com](mailto:jandabrowski77@gmail.com) · [GitHub](https://github.com/jandabrowski2002)
